@@ -11,6 +11,8 @@ namespace escolaDeIdiomas
         //Declarar a Variável que representará as classes control
         private ControlAluno controleAluno;
         private ControlIdioma controleIdioma;
+        private ControlAvaliacao controleAvaliacao;
+        private ControlProfessor controleProfessor;
         private int opcaoPrincipal;
         private int opcaoGeral;
 
@@ -19,6 +21,8 @@ namespace escolaDeIdiomas
         {
             controleAluno = new ControlAluno();
             controleIdioma = new ControlIdioma();
+            controleAvaliacao = new ControlAvaliacao();
+            controleProfessor = new ControlProfessor();
         }//fim do construtor
 
         //Métodos GETs e SETs
@@ -42,7 +46,9 @@ namespace escolaDeIdiomas
                               "Escolha uma das opções abaixo" +
                               "\n0.Sair" +
                               "\n1.Aluno" +
-                              "\n2.Idioma");
+                              "\n2.Idioma" +
+                              "\n3.Avaliação" +
+                              "\n4.Professor");
             ModificarOpcaoPrincipal = Convert.ToInt32(Console.ReadLine());
         }//fim do metodo
 
@@ -64,6 +70,14 @@ namespace escolaDeIdiomas
                     case 2:
                         Console.WriteLine("Idioma");
                         ExecutarIdioma();
+                        break;
+                    case 3:
+                        Console.WriteLine("Avaliação");
+                        ExecutarAvaliacao();
+                        break;
+                    case 4:
+                        Console.WriteLine("Professor");
+                        ExecutarProfessor();
                         break;
                     default:
                         Console.WriteLine("Opção Invalida");
@@ -149,45 +163,147 @@ namespace escolaDeIdiomas
                 MenuGeral();
                 switch (ModificarOpcaoGeral)
                 {
-                  case 0:
-                  Console.WriteLine("Voltar ao menu anterior");
-                break;
+                    case 0:
+                        Console.WriteLine("Voltar ao menu anterior");
+                        break;
                     case 1:
-                    Console.WriteLine("Cadastrar Idioma");
-                    //Solicitar os dados
-                    Console.WriteLine("Informe o título: ");
-                    string descricao = Console.ReadLine();
-                    //Criar a estrutura
-                    this.controleIdioma = new ControlIdioma(descricao);
-                    break;
-                case 2:
-                    Console.WriteLine("Consultar Título");
-                    this.controleIdioma.Imprimir();
-                    break;
-                case 3:
-                    Console.WriteLine("Consultar Título por Codigo");
-                    this.controleIdioma.ConsultarPorCodigo();
-                    break;
-                case 4:
-                    Console.WriteLine("Atualizar Título");
-                    //Executando o método
-                    this.controleIdioma.Atualizar();
-                    break;
-                case 5:
-                    Console.WriteLine("Deletar Título");
-                    //Executando o método
-                    this.controleIdioma.Deletar();
-                    break;
-                default:
-                    Console.WriteLine("Código informado não é válido!");
-                    break;
+                        Console.WriteLine("Cadastrar Idioma");
+                        //Solicitar os dados
+                        Console.WriteLine("Informe o título: ");
+                        string titulo = Console.ReadLine();
+                        //Criar a estrutura
+                        this.controleIdioma = new ControlIdioma(titulo);
+                        break;
+                    case 2:
+                        Console.WriteLine("Consultar Título");
+                        this.controleIdioma.Imprimir();
+                        break;
+                    case 3:
+                        Console.WriteLine("Consultar Título por Codigo");
+                        this.controleIdioma.ConsultarPorCodigo();
+                        break;
+                    case 4:
+                        Console.WriteLine("Atualizar Título");
+                        //Executando o método
+                        this.controleIdioma.Atualizar();
+                        break;
+                    case 5:
+                        Console.WriteLine("Deletar Título");
+                        //Executando o método
+                        this.controleIdioma.Deletar();
+                        // Chamar o Idioma
+                        break;
+                    default:
+                        Console.WriteLine("Código informado não é válido!");
+                        break;
                 }//fim do switch
             } while (ModificarOpcaoGeral != 0);
         }//fim do método
 
+        public void ExecutarAvaliacao()
+        {
+            do
+            {
+                Console.WriteLine("\n\nMenu Avaliação");
+                MenuGeral();
+                switch (ModificarOpcaoGeral)
+                {
+                    case 0:
+                        Console.WriteLine("Voltar ao menu anterior");
+                        break;
+                    case 1:
+                        Console.WriteLine("\nCadastrar");
+                        //Pegar os dados da avaliacao
+                        Console.WriteLine("Cadastrar Avaliação: ");
+                        //Coletando os dados
+                        Console.WriteLine("Cadastrar a Nota");
+                        double nota = Convert.ToDouble(Console.ReadLine());
 
+                        Console.WriteLine("Informe o Dia: ");
+                        DateTime data = Convert.ToDateTime(Console.ReadLine());
 
+                        Console.WriteLine("Adicione uma Observação: ");
+                        string observacao = Console.ReadLine();
+                        //Chamar a Avaliacao
+                        this.controleAvaliacao = new ControlAvaliacao(nota,data,observacao);
+                        break;
+                    case 2:
+                        Console.WriteLine("\nConsultar");
+                        this.controleAvaliacao.Imprimir();
+                        break;
+                    case 3:
+                        Console.WriteLine("\nConsultar Avaliação por código");
+                        this.controleAvaliacao.ConsultarPorCodigo();
+                        break;
+                    case 4:
+                        Console.WriteLine("\nAtualizar");
+                        //Executar a operação
+                        this.controleAvaliacao.Atualizar();
+                        break;
+                    case 5:
+                        Console.WriteLine("\nExcluir!");
+                        this.controleAvaliacao.Deletar();
+                        break;
+                    default:
+                        Console.WriteLine("Opção Escolhida não é válida! Tente Novamente!");
+                        break;
+                }//fim do switch
+            } while (ModificarOpcaoGeral != 0); //Fim da repeticao
+        }//fim do metodo ExecutarAvaliacao
 
-    }
-}
+        public void ExecutarProfessor()
+        {
+            do
+            {
+                Console.WriteLine("\n\n Menu Professor");
+                MenuGeral();
+                switch (ModificarOpcaoGeral)
+                {
+                    case 0:
+                        Console.WriteLine("Voltar ao menu anterior");
+                        break;
+                    case 1:
+                        Console.WriteLine("\nCadastrar");
+                        //pegar os dados do Professor
+                        Console.WriteLine("Cadastrar Professor");
+                        //coletando dados
+                        Console.WriteLine("Cadastrar Nome do Professor: ");
+                        string nome = Console.ReadLine();
+
+                        Console.WriteLine("Cadastrar Telefone: ");
+                        string telefone = Console.ReadLine();
+
+                        Console.WriteLine("Cadastrar Formação: ");
+                        string formacao = Console.ReadLine();
+
+                        Console.WriteLine("Cadastrar Idiomas: ");
+                        string idioma = Console.ReadLine();
+                        // Chamar o professor
+                        this.controleProfessor = new ControlProfessor(nome, telefone, formacao, idioma);
+                        break;
+                    case 2:
+                        Console.WriteLine("\nConsultar");
+                        this.controleProfessor.Imprimir();
+                        break;
+                    case 3:
+                        Console.WriteLine("\nConsultar Avaliação por código");
+                        this.controleProfessor.ConsultarPorCodigo();
+                        break;
+                    case 4:
+                        Console.WriteLine("\nAtualizar");
+                        //Executar a operação
+                        this.controleProfessor.Atualizar();
+                        break;
+                    case 5:
+                        Console.WriteLine("\nExcluir!");
+                        this.controleProfessor.Deletar();
+                        break;
+                    default:
+                        Console.WriteLine("Opção Escolhida não é válida! Tente Novamente!");
+                        break;
+                }//fim do switch
+            } while (ModificarOpcaoGeral != 0); //Fim da repeticao
+        }//fim do metodo ExecutarProfessor
+    }//fim da classe
+}//fim do projeto
 

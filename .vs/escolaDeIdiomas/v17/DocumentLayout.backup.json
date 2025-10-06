@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escoladeidiomas\\controlmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\controlmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escoladeidiomas\\controlaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\controlaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escoladeidiomas\\controlidioma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\controlidioma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escoladeidiomas\\controlavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\controlavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|c:\\users\\pedro.hsoliveira60\\source\\repos\\escoladeidiomas\\escoladeidiomas\\controlprofessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\controlprofessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|c:\\users\\pedro.hsoliveira60\\source\\repos\\escoladeidiomas\\escoladeidiomas\\daoprofessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\daoprofessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escoladeidiomas\\daoidioma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\daoidioma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|c:\\users\\pedro.hsoliveira60\\source\\repos\\escoladeidiomas\\escoladeidiomas\\daoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\daoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escoladeidiomas\\daoaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D311C51-FD72-4AB6-B55F-FF5808C7C094}|escolaDeIdiomas\\escolaDeIdiomas.csproj|solutionrelative:escoladeidiomas\\daoaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ControlProfessor.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlProfessor.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\ControlProfessor.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlProfessor.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\ControlProfessor.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAMwFUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:58:12.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DAOAluno.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOAluno.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\DAOAluno.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOAluno.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\DAOAluno.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAA8wLkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:21.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ControlAluno.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlAluno.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\ControlAluno.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlAluno.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\ControlAluno.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwE0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:18.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControlMenu.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlMenu.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\ControlMenu.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlMenu.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\ControlMenu.cs",
+              "ViewState": "AgIAABUBAAAAAAAAAAAAwCYBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:20.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ControlAvaliacao.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlAvaliacao.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\ControlAvaliacao.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlAvaliacao.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\ControlAvaliacao.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwEsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:13:25.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ControlIdioma.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlIdioma.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\ControlIdioma.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\ControlIdioma.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\ControlIdioma.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:19.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DAOProfessor.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOProfessor.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\DAOProfessor.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOProfessor.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\DAOProfessor.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAQwDoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:27:18.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DAOIdioma.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOIdioma.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\DAOIdioma.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOIdioma.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\DAOIdioma.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:22.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DAOAvaliacao.cs",
+              "DocumentMoniker": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOAvaliacao.cs",
+              "RelativeDocumentMoniker": "escolaDeIdiomas\\DAOAvaliacao.cs",
+              "ToolTip": "C:\\Users\\pedro.hsoliveira60\\source\\repos\\escolaDeIdiomas\\escolaDeIdiomas\\DAOAvaliacao.cs",
+              "RelativeToolTip": "escolaDeIdiomas\\DAOAvaliacao.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAIwD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:11:22.031Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using MySql.Data; //Import do MySQL
@@ -49,8 +50,8 @@ namespace escolaDeIdiomas
                 parameter.MySqlDbType = MySqlDbType.Date;
                 parameter.Value = $"{dia.Year}-{dia.Month}-{dia.Day}";
 
-                dados = $"('','{nota},'{parameter.Value}','{observacao}')";
-                comando = $"Insert into aluno (codigo,nome,dia,observacao) values {dados}";
+                dados = $"('','{nota}','{parameter.Value}','{observacao}')";
+                comando = $"Insert into avaliacao(codigo,nota,dia,observacao) values{dados}";
                 //Lançar dados no banco
                 MySqlCommand sql = new MySqlCommand(comando, conexao);
                 string resultado = "" + sql.ExecuteNonQuery();//Comando de inserção/açoes
@@ -161,6 +162,24 @@ namespace escolaDeIdiomas
                 return $"\nAlgo deu errado!\n\n {erro}";
             }
         }//fim do método Datetime
+
+        public string Atualizar(int codigo, string campo, double novoDado)
+        {
+            try
+            {
+                string query = $"update idioma set {campo} = '{novoDado}' where codigo = '{codigo}'";
+                //Executar o comando
+                MySqlCommand sql = new MySqlCommand(query, conexao);
+                string resultado = "" + sql.ExecuteNonQuery();
+                return resultado + " dado atualizado com sucesso!";
+            }
+            catch (Exception erro)
+            {
+                return $"\nAlgo deu errado!\n\n {erro}";
+            }
+        }//fim do método Datetime
+
+
 
         public string Deletar(int codigo)
         {

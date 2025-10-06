@@ -48,14 +48,14 @@ using System.Threading.Tasks;
                               "\n3. Telefone ");
             int escolha = Convert.ToInt32(Console.ReadLine());
             //Coletar o código
-            Console.WriteLine("Informe o código de onde vai atualizar");
-            int codigo = Convert.ToInt32(Console.ReadLine());
 
             //Pequeno escolha
             switch (escolha)
             {
                 case 1:
                     Console.WriteLine("\n\nAtualizar o Nome");
+                    Console.WriteLine("Informe o código de onde deseja atualizar");
+                    int codigo = Convert.ToInt32(Console.ReadLine());
                     //Novo nome
                     Console.WriteLine("Informe o novo Nome: ");
                     string nome = Console.ReadLine();
@@ -64,6 +64,8 @@ using System.Threading.Tasks;
                     break;
                 case 2:
                     Console.WriteLine("\n\nAtualizar o e-mail");
+                    Console.WriteLine("Informe o código de onde deseja atualizar");
+                    codigo = Convert.ToInt32(Console.ReadLine());
                     //Novo email
                     Console.WriteLine("Informe o novo e-mail");
                     string email = Console.ReadLine();
@@ -72,6 +74,8 @@ using System.Threading.Tasks;
                     break;
                 case 3:
                     Console.WriteLine("\n\nAtualizar o Telefone");
+                    Console.WriteLine("Informe o código de onde deseja atualizar");
+                    codigo = Convert.ToInt32(Console.ReadLine());
                     //novo telefone
                     Console.WriteLine("Informe o novo Telefone");
                     string telefone = Console.ReadLine();

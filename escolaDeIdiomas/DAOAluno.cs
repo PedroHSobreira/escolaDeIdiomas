@@ -144,7 +144,7 @@ namespace escolaDeIdiomas
         {
             try
             {
-                string query = $"uptade aluno set {campo} = '{novoDado}' where codigo = '{codigo}'";
+                string query = $"update aluno set {campo} = '{novoDado}' where codigo = '{codigo}'";
                 //Executar o comando
                 MySqlCommand sql = new MySqlCommand(query, conexao);
                 string resultado = "" + sql.ExecuteNonQuery();

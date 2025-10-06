@@ -42,15 +42,14 @@ namespace escolaDeIdiomas
             Console.WriteLine("Informe o código do campo que deseja atualizar: " +
                               "\n1. Titulo");
             int escolha = Convert.ToInt32(Console.ReadLine());
-            //Coletar o código
-            Console.WriteLine("Informe o código de onde vai atualizar");
-            int codigo = Convert.ToInt32(Console.ReadLine());
 
             //Pequeno escolha
             switch (escolha)
             {
                 case 1:
                     Console.WriteLine("\n\nAtualizar o Título");
+                    Console.WriteLine("Informe o código de onde deseja atualizar");
+                    int codigo = Convert.ToInt32(Console.ReadLine());
                     //Novo nome
                     Console.WriteLine("Informe o novo Título: ");
                     string titulo = Console.ReadLine();
