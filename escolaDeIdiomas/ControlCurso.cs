@@ -54,8 +54,77 @@ namespace escolaDeIdiomas
             switch (escolha)
             {
                 case 1:
-            }
-        }
+                    Console.WriteLine("\n\nAtualizar Curso");
+                    Console.WriteLine("Informe o código de onde deseja atualizar");
+                    int codigo = Convert.ToInt32(Console.ReadLine());
+                    //Novo nome
+                    Console.WriteLine("Informe o novo Curso ");
+                    string nome = Convert.ToString(Console.ReadLine());
+                    //Atualizar
+                    Console.WriteLine(this.dao.Atualizar(codigo, "nome", nome));
+                    break;
+                    case 2:
+                    Console.WriteLine("\n\nAtualizar a Carga Horaria");
+                    Console.WriteLine("Informe a nova Carga Horaria");
+                    codigo = Convert.ToInt32(Console.ReadLine());
+                    //nova Carga Horaria
+                    int cargaHoraria = Convert.ToInt32(Console.ReadLine());
+                    //Atualizar
+                    Console.WriteLine(this.dao.Atualizar(codigo, "cargaHoraria", cargaHoraria));
+                    break;
+                case 3:
+                    Console.WriteLine("\n\nAtualizar Valor");
+                    Console.WriteLine("Informe a novo Valor");
+                    codigo = Convert.ToInt32(Console.ReadLine());
+                    //nova Carga Horaria
+                    int valor = Convert.ToInt32(Console.ReadLine());
+                    //Atualizar
+                    Console.WriteLine(this.dao.Atualizar(codigo, "valor", valor));
+                    break;
+                case 4:
+                    Console.WriteLine("\n\nAtualizar a Codigo Idioma");
+                    Console.WriteLine("Informe a nova Codigo Idioma");
+                    codigo = Convert.ToInt32(Console.ReadLine());
+                    //nova Carga Horaria
+                    int codigoIdioma = Convert.ToInt32(Console.ReadLine());
+                    //Atualizar
+                    Console.WriteLine(this.dao.Atualizar(codigo, "codigoIdioma", codigoIdioma));
+                    break;
+                case 5:
+                    Console.WriteLine("\n\nAtualizar a Codigo Avaliacao");
+                    Console.WriteLine("Informe a nova Codigo Avaliacao");
+                    codigo = Convert.ToInt32(Console.ReadLine());
+                    //nova Carga Horaria
+                    int codigoAvaliacao= Convert.ToInt32(Console.ReadLine());
+                    //Atualizar
+                    Console.WriteLine(this.dao.Atualizar(codigo, "codigoAvaliacao", codigoAvaliacao));
+                    break;
 
+                default:
+                    Console.WriteLine("Impossivel Atualizar");
+                    break;
+            }//fim do metodo
+        }//fim do atualizar
+
+        public void Deletar()
+        {
+            this.dao = new DAOCurso();
+            Console.WriteLine("Informe o que deseja deletar: " +
+                              "\n1.Código");
+            int escolha = Convert.ToInt32(Console.ReadLine());
+            switch (escolha)
+            {
+                case 1:
+                    Console.WriteLine("\n\nDeletar por código");
+                    Console.WriteLine("Informe o código que deseja deletar: ");
+                    int codigo = Convert.ToInt32(Console.ReadLine());
+                    //Deletar   
+                    Console.WriteLine(this.dao.Deletar(codigo));
+                    break;
+                default:
+                    Console.WriteLine("Impossível Deletar");
+                    break;
+            }//fim do switch
+        }//fim do deletar
     }
 }
